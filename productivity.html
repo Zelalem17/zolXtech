@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productivity</title>
+  <meta name="description" content="Time management, focus, and study strategies from ZolaXTech." />
+  <link rel="canonical" href="/productivity.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: "#0A0F1C", 900: "#0F172A", 800: "#16213A", 700: "#1E293B" },
+            electric: { 400: "#60A5FA", 500: "#3B82F6", 600: "#2563EB" },
+            cyan: { 400: "#22D3EE", 500: "#06B6D4", 600: "#0891B2" },
+            violet: { 400: "#A78BFA", 500: "#8B5CF6", 600: "#7C3AED" },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root { --font-display: 'Sora', sans-serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace; }
+  </style>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="relative min-h-screen overflow-x-hidden bg-white">
+  <div class="grid-pattern-bg"></div>
+  <div id="header" class="relative z-10"></div>
+
+  <main class="relative z-10">
+    <div class="mx-auto max-w-7xl px-6 py-20">
+      <p class="section-eyebrow">Magazine</p>
+      <h1 class="mt-3 font-display text-3xl font-bold text-navy-900 sm:text-4xl">Productivity</h1>
+      <p class="mt-2 max-w-xl text-slate-500">Study methods, focus techniques, goal setting, and daily systems that actually hold up.</p>
+      <div id="productivity-grid" class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"></div>
+    </div>
+  </main>
+
+  <div id="footer" class="relative z-10"></div>
+
+  <script src="/js/include.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/mockData.js"></script>
+  <script src="/js/render.js"></script>
+  <script src="/js/main.js"></script>
+  <script>loadArticlesBySection("productivity", "productivity-grid");</script>
+</body>
+</html>

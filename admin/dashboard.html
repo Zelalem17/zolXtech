@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <meta name="description" content="ZolaXTech admin dashboard." />
+  <link rel="canonical" href="/admin/dashboard.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: { 950: "#0A0F1C", 900: "#0F172A", 800: "#16213A", 700: "#1E293B" },
+            electric: { 400: "#60A5FA", 500: "#3B82F6", 600: "#2563EB" },
+            cyan: { 400: "#22D3EE", 500: "#06B6D4", 600: "#0891B2" },
+            violet: { 400: "#A78BFA", 500: "#8B5CF6", 600: "#7C3AED" },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root { --font-display: 'Sora', sans-serif; --font-body: 'Inter', sans-serif; --font-mono: 'JetBrains Mono', monospace; }
+  </style>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="relative min-h-screen overflow-x-hidden bg-white">
+  <div class="grid-pattern-bg"></div>
+  <div id="header" class="relative z-10"></div>
+
+  <main class="relative z-10">
+    <div class="mx-auto max-w-7xl px-6 py-14">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="section-eyebrow">Admin</p>
+          <h1 class="mt-2 font-display text-3xl font-bold text-navy-900">Dashboard</h1>
+        </div>
+        <button id="admin-logout" class="btn-secondary !px-4 !py-2 text-sm">Log out</button>
+      </div>
+
+      <div id="admin-tabs" class="mt-8 flex gap-2 overflow-x-auto border-b border-slate-200 pb-px">
+        <button data-tab="Overview" class="admin-tab shrink-0 border-b-2 border-cyan-500 px-4 py-3 text-sm font-medium text-navy-900">Overview</button>
+        <button data-tab="Articles" class="admin-tab shrink-0 border-b-2 border-transparent px-4 py-3 text-sm font-medium text-slate-500 hover:text-navy-900">Articles</button>
+        <button data-tab="Videos" class="admin-tab shrink-0 border-b-2 border-transparent px-4 py-3 text-sm font-medium text-slate-500 hover:text-navy-900">Videos</button>
+        <button data-tab="Research" class="admin-tab shrink-0 border-b-2 border-transparent px-4 py-3 text-sm font-medium text-slate-500 hover:text-navy-900">Research</button>
+        <button data-tab="Comments" class="admin-tab shrink-0 border-b-2 border-transparent px-4 py-3 text-sm font-medium text-slate-500 hover:text-navy-900">Comments</button>
+        <button data-tab="Newsletter" class="admin-tab shrink-0 border-b-2 border-transparent px-4 py-3 text-sm font-medium text-slate-500 hover:text-navy-900">Newsletter</button>
+        <button data-tab="Messages" class="admin-tab shrink-0 border-b-2 border-transparent px-4 py-3 text-sm font-medium text-slate-500 hover:text-navy-900">Messages</button>
+      </div>
+
+      <div id="admin-overview" class="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-5"></div>
+      <div id="admin-placeholder" class="glass-card mt-8 hidden p-10 text-center text-slate-500"></div>
+    </div>
+  </main>
+
+  <div id="footer" class="relative z-10"></div>
+
+  <script src="/js/include.js"></script>
+  <script src="/js/api.js"></script>
+  <script src="/js/pages/admin-dashboard.js"></script>
+</body>
+</html>
